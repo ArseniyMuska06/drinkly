@@ -1,0 +1,462 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button, input {
+    font: inherit;
+}
+
+h1 {
+    font-size: 24pt;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f6fe;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.gray-smaller {
+    color: #64748b;
+    font-size: 10pt;
+}
+
+.gray {
+    color: #64748b;
+}
+
+.blue-bold {
+    color: #458bf7;
+    font-weight: 600;
+}
+
+.own-dishes-lable {
+    color: #64748b;
+    text-transform: uppercase;
+    font-size: 9pt;
+    letter-spacing: 0.1rem;
+    font-weight: 600;
+}
+
+.onboarding {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    justify-content: space-around;
+    padding: 1rem;
+}
+
+.liters-per-day {
+    border: 2px solid white;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    border-radius: 20px;
+    padding: 1.25rem 1.5rem;
+    width: 100%;
+    background-color: white;
+    transition-property: border;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    box-shadow: 0 0 10px rgba(183, 183, 183, 0.352);
+}
+
+.liters-per-day:focus-within {
+    border-color:#3b82f6;
+}
+
+.liters-input {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.liters-input input {
+    width: 100%;
+    font-size: 16pt;
+    padding: 0.75rem 1rem;
+    background-color: #f8fafc;
+    border: 1px solid #d7dce3;
+    border-radius: 10px;
+    font-weight: 700;
+    transition-property: border-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.liters-input input:focus-visible {
+    border: 1px solid #3b82f6;
+    outline: none;
+}
+
+.liters-input p {
+    font-weight: 600;
+    color: #64748b;
+    font-size: 12pt;
+}
+
+.next-button {
+    width: 100%;
+    background: linear-gradient(to right, #3b85f6, #39baf8);
+    color: white;
+    border: none;
+    padding: 1rem 0;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 13pt;
+    box-shadow: 0 4px 10px #39bcf85c;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.next-button:hover {
+    transform: translateY(-1px)
+}
+
+.next-button:disabled {
+    background: #e2e8f0;
+    box-shadow: none;
+    color: #94a3b8;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.containers {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    height: 100vh;
+}
+
+.containers form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 100vh;
+}
+
+.containers .header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.containers .main {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.containers .header h2 {
+    font-size: 16pt;
+}
+
+.containers .header p {
+    color: #64748b;
+}
+
+.drink-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.drink-option {
+    display: flex;
+    gap: 0.75rem;
+    background-color: white;
+    padding: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8pt;
+}
+
+.drink-option p {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.drink-option input {
+    transform: scale(1.25);
+}
+
+.added-drink-volumes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.users-drink-volume {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    background-color: white;
+    border: 2px solid #e4eaf1;
+    border-radius: 10px;
+}
+
+.users-drink-volume button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.users-drink-volume img {
+    width: 12px;
+    height: 12px;
+    background-position: center;
+}
+
+.add-drink-volume {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 1rem;
+    border: 2px dashed #93c5fd;
+    border-radius: 10px;
+    gap: 0.8rem;
+}
+
+.add-drink-volume div {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.add-drink-volume input {
+    width: 100%;
+    padding: 0.5rem 0.7rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    transition-property: border-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.add-drink-volume input[type="number"] {
+    max-width: 80px;
+}
+
+.add-drink-volume input:focus-visible {
+    border: 1px solid #3b82f6;
+    outline: none;
+}
+
+.add-drink-volume button {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 0.7rem 0;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background-color 0.1s ease,
+        color 0.1s ease;
+}
+
+.add-drink-volume button:hover {
+    background: #2563eb;
+}
+
+.add-drink-volume button:disabled {
+    background: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.containers-form-buttons {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.containers-form-buttons button {
+    padding: 1rem 0;
+}
+
+.back-button {
+    width: 15%;
+    background: #e8eef5;
+    color: #94a3b8;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition:
+        background-color 0.1s ease,
+        color 0.1s ease;
+}
+
+.back-button:hover {
+    background: #e2e8f0;
+}
+
+.done-button {
+    width: 100%;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition:
+        background-color 0.1s ease,
+        color 0.1s ease;
+}
+
+.done-button:hover {
+    background: #2563eb;
+}
+
+.done-button:disabled {
+    background: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.home {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.water-progress {
+    padding: 1rem 0;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #acabab3b;
+}
+
+.water-progress-container {
+    position: relative;
+    width: 220px;
+    height: 220px;
+}
+
+.water-progress-circle {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform: rotate(270deg);
+}
+
+.water-progress-gray-circle,
+.water-progress-blue-circle {
+    fill: none;
+    stroke-width: 16;
+}
+
+.water-progress-gray-circle {
+    stroke: #e2e8f0;
+}
+
+.water-progress-blue-circle {
+    stroke: #438af7;
+    stroke-linecap: round;
+    transition-property: stroke-dashoffset;
+    transition-duration: 0.4s;
+    transition-timing-function: ease;
+    filter: drop-shadow(0 0 2px #438af780);
+}
+
+.water-progress-desc {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%)
+}
+
+.water-progress-desc h2 {
+    font-size: 24pt;
+    margin-bottom: 0.7rem;
+}
+
+.water-progress-desc .liters-drunk {
+    margin-bottom: 0.2rem;
+    font-size: 12pt;
+    color: #64748b;
+}
+
+.water-progress-desc .per-day-liters {
+    font-size: 10pt;
+    color: #64748b;
+}
+
+.quick-adding {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.quick-adding-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.quick-adding-head p {
+    font-weight: 600;
+}
+
+.quick-adding-head button {
+    border: 1px solid #e8edf3;
+    border-radius: 20px;
+    background-color: #e8edf3;
+    color: #64748b;
+    font-size: 10pt;
+    font-weight: 600;
+    padding: 0.4rem 0.8rem;
+    transition: 
+        background 0.2s ease,
+        border 0.2s ease,
+        color 0.2s ease;
+}
+
+.quick-adding-head button:hover {
+    background-color: #fef2f2;
+    border-color: #fef2f2;
+    color: #ef4444;
+}
+
+.quick-adding-main {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+}
+
+.quick-adding-main button {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 18px;
+    padding: 1rem 0;
+    font-size: 10pt;
+    box-shadow: 0 0 10px #acabab3b;
+    transition:
+        border 0.2s ease,
+        transform 0.2s ease;
+}
+
+.quick-adding-main button:hover {
+    border-color: #93c5fd;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #9ac6f86e;
+}
